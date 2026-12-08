@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070b12">
+<meta name="description" content="Mohammed Azrif — BCA student focused on Artificial Intelligence, DevOps and Full Stack Development. Exploring Python, SQL and Machine Learning.">
+<title>Mohammed Azrif | AI & Software Developer</title>
+<style>
+:root{--bg:#070b12;--panel:#0d1420;--panel2:#101b2a;--line:rgba(145,190,220,.15);--text:#eaf5ff;--muted:#8fa5b8;--ice:#8edcff;--ice2:#4bb8ef;--glow:rgba(83,190,245,.22);--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 78% 0%,rgba(34,113,158,.16),transparent 34%),radial-gradient(ellipse at 5% 38%,rgba(39,93,145,.1),transparent 30%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:linear-gradient(rgba(142,220,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(142,220,255,.055) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(to bottom,black,transparent 85%);z-index:-1}
+a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}.nav{position:fixed;top:0;left:0;right:0;z-index:10;background:rgba(7,11,18,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.navin{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.04em}.brand span{color:var(--ice)}.navlinks{display:flex;gap:28px;color:var(--muted);font-size:.88rem}.navlinks a:hover{color:var(--ice)}.menu{display:none;background:none;color:var(--text);border:1px solid var(--line);padding:8px 11px;border-radius:9px}
+.hero{min-height:760px;display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:48px;padding-top:110px;padding-bottom:70px}.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(142,220,255,.25);background:rgba(79,169,213,.08);padding:7px 12px;border-radius:999px;color:var(--ice);font-size:.76rem;letter-spacing:.12em;text-transform:uppercase}.dot{width:7px;height:7px;background:#70d7ff;border-radius:50%;box-shadow:0 0 14px #70d7ff}.hero h1{font-size:clamp(3.2rem,7vw,6.1rem);line-height:.99;letter-spacing:-.065em;margin:25px 0 18px}.hero h1 span{display:block;color:var(--ice);text-shadow:0 0 38px rgba(92,190,239,.25)}.hero p{max-width:600px;color:#a9bdcc;font-size:1.08rem}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 18px;border-radius:10px;font-weight:700;font-size:.9rem;border:1px solid var(--line);transition:.2s}.primary{background:linear-gradient(135deg,#a9e8ff,#55bce9);color:#07111b;border-color:transparent;box-shadow:0 8px 30px rgba(75,184,239,.18)}.secondary{background:rgba(255,255,255,.025);color:var(--text)}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px var(--glow)}.meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:28px;color:var(--muted);font-size:.84rem}.meta span{display:flex;align-items:center;gap:7px}
+.lab{position:relative;min-height:430px;display:grid;place-items:center}.orb{width:min(350px,75vw);aspect-ratio:1;border-radius:50%;position:relative;background:radial-gradient(circle at 50% 50%,rgba(101,204,255,.17),rgba(36,112,164,.06) 42%,transparent 68%);filter:drop-shadow(0 0 42px rgba(69,177,232,.16))}.orb:before,.orb:after{content:"";position:absolute;inset:9%;border:1px solid rgba(142,220,255,.45);border-radius:50%;transform:rotateX(67deg) rotateZ(-22deg);animation:spin 18s linear infinite}.orb:after{inset:1%;transform:rotateX(67deg) rotateZ(54deg);border-color:rgba(142,220,255,.22);animation-direction:reverse;animation-duration:24s}.core{position:absolute;inset:29%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#d8f5ff,#67c9f5 25%,#17628e 65%,#07111b);box-shadow:0 0 45px rgba(85,194,245,.5),inset -15px -18px 28px rgba(0,0,0,.55);animation:pulse 4s ease-in-out infinite}.core:after{content:"AI";position:absolute;inset:0;display:grid;place-items:center;color:#092033;font-weight:900;font-size:2rem;letter-spacing:.08em}.orbit-label{position:absolute;padding:8px 11px;border:1px solid var(--line);background:rgba(11,21,33,.85);border-radius:9px;color:#b8d7e9;font-size:.72rem;letter-spacing:.08em;backdrop-filter:blur(10px)}.l1{top:13%;left:1%}.l2{right:-1%;top:29%}.l3{bottom:13%;left:8%}.scan{position:absolute;width:85%;height:1px;background:linear-gradient(90deg,transparent,var(--ice),transparent);opacity:.55;animation:scan 5s ease-in-out infinite}
+.section{padding:95px 0;border-top:1px solid var(--line)}.kicker{color:var(--ice);font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800}.heading{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.045em;line-height:1.1;margin:10px 0 13px}.sub{color:var(--muted);max-width:650px;margin:0 0 36px}.aboutgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}.card{background:linear-gradient(145deg,rgba(17,29,44,.9),rgba(10,17,27,.9));border:1px solid var(--line);border-radius:17px;padding:25px;box-shadow:0 15px 45px rgba(0,0,0,.12)}.card h3{margin:0 0 10px;font-size:1.08rem}.card p{margin:0;color:var(--muted)}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{padding:17px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.018)}.fact small{display:block;color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.1em}.fact strong{display:block;margin-top:5px;font-size:.94rem}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill{padding:22px;border:1px solid var(--line);border-radius:15px;background:rgba(12,21,33,.8)}.skill .icon{font-size:1.35rem;color:var(--ice)}.skill h3{margin:12px 0 5px}.skill p{margin:0;color:var(--muted);font-size:.88rem}.level{margin-top:16px;height:5px;background:#1a2b3b;border-radius:20px;overflow:hidden}.level i{display:block;height:100%;background:linear-gradient(90deg,#438fbd,#a5e8ff);border-radius:20px}.levelnote{font-size:.72rem;color:#8199ad;margin-top:7px}
+.projectgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}.project{min-height:205px;position:relative;overflow:hidden}.project:after{content:"";position:absolute;width:180px;height:180px;border:1px solid rgba(142,220,255,.09);border-radius:50%;right:-70px;bottom:-95px;box-shadow:0 0 0 20px rgba(142,220,255,.025),0 0 0 42px rgba(142,220,255,.02)}.tag{display:inline-block;font-size:.7rem;color:var(--ice);border:1px solid rgba(142,220,255,.2);padding:4px 8px;border-radius:20px;margin-bottom:13px}.project p{max-width:470px}.project .status{display:inline-flex;align-items:center;gap:7px;color:#a7bac9;font-size:.78rem;margin-top:18px}.project .status:before{content:"";width:6px;height:6px;background:#d9b76b;border-radius:50%}
+.edu{display:grid;grid-template-columns:1fr .75fr;gap:18px}.eduitem{border-left:2px solid var(--ice);padding:3px 0 3px 20px}.eduitem h3{margin:0 0 6px}.eduitem p{margin:0;color:var(--muted)}.year{color:var(--ice);font-size:.8rem;font-weight:700}
+.contactbox{display:flex;align-items:center;justify-content:space-between;gap:25px}.contactbox p{color:var(--muted);margin:0;max-width:580px}.contactlinks{display:flex;gap:10px;flex-wrap:wrap}
+footer{padding:28px 0;color:#74899a;font-size:.8rem;border-top:1px solid var(--line)}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+@keyframes spin{to{transform:rotateX(67deg) rotateZ(338deg)}}@keyframes pulse{50%{transform:scale(1.06);box-shadow:0 0 65px rgba(85,194,245,.65),inset -15px -18px 28px rgba(0,0,0,.55)}}@keyframes scan{0%,100%{transform:translateY(-130px);opacity:0}50%{transform:translateY(130px);opacity:.65}}
+@media(max-width:800px){.hero{grid-template-columns:1fr;min-height:auto;padding-top:135px}.lab{min-height:330px}.aboutgrid,.edu{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}.contactbox{align-items:flex-start;flex-direction:column}}
+@media(max-width:560px){.wrap{width:min(100% - 30px,var(--max))}.navlinks{display:none;position:absolute;top:72px;left:0;right:0;padding:18px 22px 22px;background:#0a111b;border-bottom:1px solid var(--line);flex-direction:column;gap:14px}.navlinks.open{display:flex}.menu{display:block}.hero h1{font-size:3.45rem}.skills,.projectgrid{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.section{padding:72px 0}.lab{min-height:290px}.orb{width:270px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap navin">
+  <a class="brand" href="#home">AZRIF<span>.</span></a>
+  <nav class="navlinks" id="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+  <button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+</div></header>
+<main>
+<section class="wrap hero" id="home">
+  <div class="reveal">
+    <div class="eyebrow"><span class="dot"></span> AI / SOFTWARE DEVELOPMENT · STUDENT</div>
+    <h1>Mohammed <span>Azrif.</span></h1>
+    <p>Exploring the intersection of <strong>Artificial Intelligence</strong>, software development and data. Building a strong foundation in Python and SQL while learning the fundamentals of AI and Machine Learning.</p>
+    <div class="actions"><a class="btn primary" href="#projects">Explore my work <span>↗</span></a><a class="btn secondary" href="mailto:azrif069@email.com">Contact me <span>✉</span></a></div>
+    <div class="meta"><span>⌖ Mangaluru, India</span><span>⌘ BCA · Class of 2027</span></div>
+  </div>
+  <div class="lab reveal" aria-label="Abstract animated AI-inspired orb">
+    <div class="orb"><div class="core"></div><div class="scan"></div></div>
+    <div class="orbit-label l1">PYTHON</div><div class="orbit-label l2">MACHINE LEARNING</div><div class="orbit-label l3">DATA · LOGIC · SYSTEMS</div>
+  </div>
+</section>
+
+<section class="section" id="about"><div class="wrap">
+  <div class="kicker">01 / About</div><h2 class="heading">Curiosity into capability.</h2><p class="sub">A student developer focused on learning the fundamentals, strengthening problem-solving skills and turning knowledge into practical work.</p>
+  <div class="aboutgrid">
+    <article class="card reveal"><h3>About me</h3><p>I'm Mohammed Azrif, a BCA student specializing in Artificial Intelligence, DevOps and Full Stack Development at Yenepoya Institute of Arts, Science and Commerce Management. I have an intermediate foundation in Python and SQL, beginner-level Excel skills, and I'm currently learning AI and Machine Learning. I'm looking to grow through hands-on projects and suitable internship opportunities.</p></article>
+    <div class="facts reveal">
+      <div class="fact"><small>Focus</small><strong>AI & Machine Learning</strong></div>
+      <div class="fact"><small>Graduation</small><strong>2027</strong></div>
+      <div class="fact"><small>Location</small><strong>Mangaluru, India</strong></div>
+      <div class="fact"><small>Current stage</small><strong>Learning & building</strong></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="section" id="skills"><div class="wrap">
+  <div class="kicker">02 / Technical toolkit</div><h2 class="heading">Skills I'm developing.</h2><p class="sub">A transparent snapshot of my current learning level. I'll update this section as I gain practical experience.</p>
+  <div class="skills">
+    <article class="skill reveal"><div class="icon">⌘</div><h3>Python</h3><p>Programming foundation and problem solving.</p><div class="level"><i style="width:66%"></i></div><div class="levelnote">Intermediate · Self-reported</div></article>
+    <article class="skill reveal"><div class="icon">▤</div><h3>SQL</h3><p>Working with relational data and queries.</p><div class="level"><i style="width:66%"></i></div><div class="levelnote">Intermediate · Self-reported</div></article>
+    <article class="skill reveal"><div class="icon">▦</div><h3>Microsoft Excel</h3><p>Beginner-level spreadsheet skills.</p><div class="level"><i style="width:30%"></i></div><div class="levelnote">Beginner · Self-reported</div></article>
+    <article class="skill reveal"><div class="icon">✧</div><h3>AI & Machine Learning</h3><p>Currently learning AI and ML fundamentals.</p><div class="level"><i style="width:22%"></i></div><div class="levelnote">Learning in progress</div></article>
+    <article class="skill reveal"><div class="icon">☁</div><h3>Cloud & DevOps</h3><p>Part of my academic specialization; practical cloud experience not yet listed.</p><div class="level"><i style="width:0%"></i></div><div class="levelnote">Not yet experienced</div></article>
+    <article class="skill reveal"><div class="icon">⌁</div><h3>Full Stack Development</h3><p>Included in my academic specialization; individual tools and proficiency to be added as developed.</p><div class="level"><i style="width:0%"></i></div><div class="levelnote">Skills to be added</div></article>
+  </div>
+</div></section>
+
+<section class="section" id="projects"><div class="wrap">
+  <div class="kicker">03 / Selected work</div><h2 class="heading">The lab is getting ready.</h2><p class="sub">I haven't published portfolio projects yet. Rather than display invented work, this space is reserved for real projects as I build and document them.</p>
+  <div class="projectgrid">
+    <article class="card project reveal"><span class="tag">UPCOMING · PYTHON</span><h3>Python project</h3><p>A practical Python project with source code, a clear README and lessons learned will appear here once completed.</p><span class="status">Not published yet</span></article>
+    <article class="card project reveal"><span class="tag">UPCOMING · AI / ML</span><h3>Machine learning project</h3><p>A documented ML experiment, including dataset source, model approach and evaluation, will be added after completion.</p><span class="status">Not published yet</span></article>
+  </div>
+</div></section>
+
+<section class="section" id="education"><div class="wrap">
+  <div class="kicker">04 / Education</div><h2 class="heading">Academic foundation.</h2><div class="edu">
+    <div class="card reveal"><div class="eduitem"><div class="year">EXPECTED GRADUATION · 2027</div><h3>Bachelor of Computer Applications (BCA)</h3><p>Specialization: Artificial Intelligence, DevOps and Full Stack Development</p><p style="margin-top:10px">Yenepoya Institute of Arts, Science and Commerce Management</p><p>Mangaluru, India</p></div></div>
+    <div class="card reveal"><h3>Courses & certifications</h3><p>Coursera learning: course titles and completion details have not yet been provided. Verified course information can be added here.</p></div>
+  </div>
+</div></section>
+
+<section class="section" id="contact"><div class="wrap">
+  <div class="kicker">05 / Get in touch</div><div class="card contactbox reveal"><div><h2 class="heading">Let's connect.</h2><p>Open to learning opportunities, collaboration and suitable AI / Machine Learning internships. Feel free to reach out.</p></div><div class="contactlinks"><a class="btn primary" href="mailto:azrif069@email.com">Email me ↗</a><a class="btn secondary" href="https://github.com/m-azrif" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Mohammed Azrif. Built with curiosity.</span><span>Designed for the next experiment <span style="color:var(--ice)">✦</span></span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const menu=document.getElementById('menu'),nav=document.getElementById('navlinks');
+menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'✕':'☰'});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰'}));
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body></html>
